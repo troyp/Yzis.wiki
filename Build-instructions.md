@@ -11,9 +11,9 @@
 mingw32-make mingw
 ```
  * Copy
-  * lua.exe lua51.dll to C:\gnuwin32\bin
+  * lua.exe lua51.dll to C:\gnuwin32\bin (optional)
   * lua.h luaconf.h lualib.h lauxlib.h to C:\gnuwin32\include
-  * liblua.a to C:\gnuwin32\lib
+  * lua51.dll to C:\gnuwin32\lib
 6. Clone the Yzis repo to your local system if not yet done
 7. Execute the following commands in a new cmd.exe window
 ```
