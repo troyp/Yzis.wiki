@@ -19,6 +19,8 @@ make
 ```
 
 ## Windows
+**Note: This doesn't work yet :-(**
+
 1. Install [Qt SDK](http://qt.nokia.com/downloads) to C:\QtSDK
  * Add C:\QtSDK\mingw\bin to PATH
  * Add C:\QtSDK\Desktop\Qt\4.7.4\mingw\bin to PATH (change path if needed)
