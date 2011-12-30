@@ -1,3 +1,23 @@
+## Mac
+1. Install Xcode
+2. Install [Qt libraries](http://qt.nokia.com/downloads)
+3. Install [Homebrew](http://mxcl.github.com/homebrew/)
+4. Install the following dependencies via homebrew
+```
+brew install cmake
+brew install doxygen
+brew install libmagic
+brew install gettext
+brew install lua
+```
+5. Clone the Yzis repo to your local system if not yet done
+6. Execute the following commands to compile
+```
+cd build
+cmake ..
+make
+```
+
 ## Windows
 1. Install [Qt SDK](http://qt.nokia.com/downloads) to C:\QtSDK
  * Add C:\QtSDK\mingw\bin to PATH
